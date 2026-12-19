@@ -8,7 +8,7 @@ import { categories, products } from './data/products.js';
 import { useStore } from './store/StoreContext.jsx';
 
 const whatsAppLink = (message = 'Hi TinyTreats! I would like to know more about your gifts.') =>
-  `https://wa.me/919980106051?text=${encodeURIComponent(message)}`;
+  `https://wa.me/919980186051?text=${encodeURIComponent(message)}`;
 const instagramDmLink = 'https://ig.me/m/tiny_treats_vb';
 
 function OrderNotice() {
@@ -57,7 +57,7 @@ function Footer() {
     <footer className="site-footer">
       <div className="footer-main">
         <div className="footer-brand"><Link className="brand" to="/" aria-label="TinyTreats home"><img className="brand-logo" src="/images/tinytreats-logo.png" alt="" /><span><strong>TinyTreats</strong><small>GIFTS THAT FEEL LIKE A HUG</small></span></Link><p>Little gifts, beautiful bouquets, and all the thoughtful touches that make someone feel extra loved.</p></div>
-        <div className="footer-contact"><h3>Come say hello</h3><div className="footer-contact-links"><a href="mailto:vanibaddi@gmail.com" aria-label="Email vanibaddi@gmail.com"><Mail size={15} /><span>vanibaddi@gmail.com</span></a><a href={whatsAppLink()} target="_blank" rel="noreferrer" aria-label="WhatsApp 9980106051"><MessageCircle size={15} /><span>+91 9980106051</span></a><a href={instagramDmLink} target="_blank" rel="noreferrer" aria-label="Instagram DM @tiny_treats_vb"><Instagram size={15} /><span>@tiny_treats_vb</span></a></div><p className="footer-note">Made with love, delivered with a smile.</p></div>
+        <div className="footer-contact"><h3>Come say hello</h3><div className="footer-contact-links"><a href="mailto:vanibaddi@gmail.com" aria-label="Email vanibaddi@gmail.com"><Mail size={15} /><span>vanibaddi@gmail.com</span></a><a href={whatsAppLink()} target="_blank" rel="noreferrer" aria-label="WhatsApp 9980186051"><MessageCircle size={15} /><span>+91 9980186051</span></a><a href={instagramDmLink} target="_blank" rel="noreferrer" aria-label="Instagram DM @tiny_treats_vb"><Instagram size={15} /><span>@tiny_treats_vb</span></a></div><p className="footer-note">Made with love, delivered with a smile.</p></div>
         <div><h3>A little more</h3><Link to="/shop">Browse the gallery <ArrowRight size={14} /></Link><Link to="/about">Our story <ArrowRight size={14} /></Link></div>
       </div>
       <div className="footer-bottom"><span>© 2026 TinyTreats. A little joy goes a long way.</span><span>Thoughtfully wrapped for you ♡</span></div>
